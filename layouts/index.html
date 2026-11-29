@@ -1,5 +1,13 @@
 {{ define "main" }}
-<section class="hero">
+{{- /* Christmas lights over the hero: shown from the sleigh's first date (the town lights switch-on) until its last date, from the sleigh page's front matter. */}}
+{{- $xmas := false }}
+{{- with site.GetPage "/events/father-christmas-sleigh" }}{{ with .Params.event }}
+{{- $from := time.AsTime .start }}
+{{- $to := (time.AsTime (.end | default .start)).AddDate 0 0 1 }}
+{{- $xmas = and (now.After $from) (now.Before $to) }}
+{{- end }}{{ end }}
+<section class="hero{{ if $xmas }} xmas{{ end }}">
+  {{- if $xmas }}<div class="xmas-lights" aria-hidden="true"></div>{{ end }}
   {{- with resources.Get "images/hero-fore-street.jpg" }}
   {{- $l := .Resize "960x webp q72" }}{{ $s := .Resize "640x webp q68" }}
   <img class="hero-bg" src="{{ $l.RelPermalink }}" srcset="{{ $s.RelPermalink }} 640w, {{ $l.RelPermalink }} 960w" sizes="100vw" width="{{ $l.Width }}" height="{{ $l.Height }}" alt="" fetchpriority="high">

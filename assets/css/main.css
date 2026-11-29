@@ -172,3 +172,11 @@ th,td{border:1px solid var(--line);padding:.4rem .6rem;text-align:left}
 .sleigh-art{position:absolute;top:.75rem;right:1rem;width:9rem;height:auto}
 .sleigh-box .facts-title,.sleigh-box .facts-title+p{padding-right:10rem}
 @media (max-width:40rem){.sleigh-art{width:5rem;top:.6rem;right:.75rem}.sleigh-box .facts-title{padding-right:5.5rem}.sleigh-box .facts-title+p{padding-right:0}}
+/* Christmas lights across the top of the home page hero (only during the sleigh season, see layouts/index.html). */
+.xmas-lights,.xmas-lights::before,.xmas-lights::after{position:absolute;left:0;right:0;top:0;height:48px;background-repeat:repeat-x;background-size:160px 48px;pointer-events:none}
+.xmas-lights{z-index:3;background-image:url(../images/xmas/lights.svg)}
+.xmas-lights::before{content:"";background-image:url(../images/xmas/glow-a.svg);animation:twinkle 2.4s ease-in-out infinite alternate}
+.xmas-lights::after{content:"";background-image:url(../images/xmas/glow-b.svg);animation:twinkle 2.4s ease-in-out 1.2s infinite alternate}
+@keyframes twinkle{from{opacity:.15}to{opacity:1}}
+.hero.xmas{padding-top:5rem}
+@media (prefers-reduced-motion:reduce){.xmas-lights::before,.xmas-lights::after{animation:none;opacity:.7}}
