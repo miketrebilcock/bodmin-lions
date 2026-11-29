@@ -82,7 +82,7 @@ main>.wrap>h2,section>h2,.band h2{margin-top:2.5rem}
 .stats strong{display:block;font-size:2rem;color:var(--link)}
 .facts{display:grid;gap:.5rem;background:var(--surface);border-left:4px solid var(--gold);padding:1rem 1.2rem;border-radius:0 var(--radius) var(--radius) 0}
 .facts div{display:grid;grid-template-columns:9rem 1fr;gap:.5rem}
-.facts dt{font-weight:700}
+.facts dt{font-weight:700;margin:0}
 .facts dd{margin:0}
 @media (max-width:30rem){.facts div{grid-template-columns:1fr;gap:0}}
 figure{margin:1.5rem 0}
