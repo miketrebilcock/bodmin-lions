@@ -7,7 +7,7 @@
   {{- range $runs }}
   <li>
     <time datetime="{{ .date }}">{{ (time.AsTime .date).Format "Monday 2 January" }}</time>
-    <span>{{ .route }} <a href="{{ .tracker }}" rel="noopener">Follow the sleigh live<span class="visually-hidden"> on {{ (time.AsTime .date).Format "Monday 2 January" }}</span></a></span>
+    <span>{{ .route }} <a href="{{ .tracker }}" rel="noopener">Follow the sleigh live<span class="visually-hidden"> on {{ (time.AsTime .date).Format "Monday 2 January" }}</span></a>{{ with .streets }}<small class="streets">{{ . }}</small>{{ end }}</span>
   </li>
   {{- end }}
 </ol>

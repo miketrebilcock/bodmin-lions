@@ -166,3 +166,4 @@ th,td{border:1px solid var(--line);padding:.4rem .6rem;text-align:left}
 .hp,.visually-hidden{position:absolute!important;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
 .facts-title{margin:0;font-size:1.25rem}
 .facts>p{margin:0}
+.sleigh-runs .streets{display:block;color:var(--muted);font-size:.95rem}
