@@ -18,7 +18,7 @@ runs:
   tracker: https://hohohere.com/bodmin/a72a0dd0-2191-4e13-88af-9e7eed214ff2
   streets: Paull Road (stop), Vivian Road, Queens Crescent, Kay Crescent, Broomfield Drive, St Mary's Road (part)
 - date: 2026-12-03
-  route: Monument Road to Crabtree Lane
+  route: Monument Way to Crabtree Lane
   tracker: https://hohohere.com/bodmin/078fc535-735d-43ba-848c-d0915a3cc5cc
   streets: Monument Way (stop), Northey Road (two stops), Beacon Road, Crabtree Lane, Barrie Crescent, Valley View
 - date: 2026-12-04
@@ -26,7 +26,7 @@ runs:
   tracker: https://hohohere.com/bodmin/90a27c5d-6c97-4860-a059-3ab619b20caf
   streets: Victoria Park (stop), Battalion Way, Marks Drive, St Nicholas Mews, Pinehurst Close, Royffe Way, Athelstone (part), Homefield Park
 - date: 2026-12-07
-  route: Treningle View to Bawden Close
+  route: Treningle View to Bawden Road
   tracker: https://hohohere.com/bodmin/0ee083d8-6a57-4e34-bede-dcc6ec7fdf77
   streets: Treningle View, Kinsman Estate, Dawe Crescent, Foster Drive, Bawden Road
 - date: 2026-12-08
@@ -38,7 +38,7 @@ runs:
   tracker: https://hohohere.com/bodmin/e014a514-25b5-4211-a6b5-68dc20397855
   streets: Green Lane, by Granny's Green (stop), Kestell Park (stop), College Green, Tretoil View, Halgavor View
 - date: 2026-12-10
-  route: Grass Valley Park to Roman Way
+  route: Grass Valley Park to Roman Drive
   tracker: https://hohohere.com/bodmin/5c8210c5-9dff-4f48-bf6c-7295c61f2786
   streets: Grass Valley Park, Moor View, Kew Vara, Trelyn, Royffe Way (stop in the crescent), Celia Heights, Omaha Road, Roman Drive
 - date: 2026-12-11
