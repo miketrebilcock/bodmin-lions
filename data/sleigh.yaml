@@ -1,0 +1,51 @@
+# Father Christmas sleigh evening runs. One source for the sleigh page, the What's on page and the home page.
+# Routes and live tracker links come from https://hohohere.com/bodmin (each run's own page is its tracker).
+# Past runs disappear automatically on the next build (the site rebuilds nightly).
+times: 6pm to 8pm
+tracker: https://hohohere.com/bodmin
+runs:
+- date: 2026-11-30
+  route: Hillside Park to Wallace Road
+  tracker: https://hohohere.com/bodmin/7a5c79b7-c933-4615-ad1b-b70f3833ca75
+- date: 2026-12-01
+  route: Harmer Close to Penquite Drive
+  tracker: https://hohohere.com/bodmin/9c2a527f-b704-4e05-be8e-e7c8f94eef7a
+- date: 2026-12-02
+  route: Paull Road to St Mary's Road
+  tracker: https://hohohere.com/bodmin/a72a0dd0-2191-4e13-88af-9e7eed214ff2
+- date: 2026-12-03
+  route: Monument Road to Crabtree Lane
+  tracker: https://hohohere.com/bodmin/078fc535-735d-43ba-848c-d0915a3cc5cc
+- date: 2026-12-04
+  route: Victoria Park to Homefield Park
+  tracker: https://hohohere.com/bodmin/90a27c5d-6c97-4860-a059-3ab619b20caf
+- date: 2026-12-07
+  route: Treningle View to Bawden Close
+  tracker: https://hohohere.com/bodmin/0ee083d8-6a57-4e34-bede-dcc6ec7fdf77
+- date: 2026-12-08
+  route: Laveddon Way to Cherry Tree Close
+  tracker: https://hohohere.com/bodmin/bb5a5905-ed50-4d22-a371-874c29f71486
+- date: 2026-12-09
+  route: Green Lane to Halgavor View
+  tracker: https://hohohere.com/bodmin/e014a514-25b5-4211-a6b5-68dc20397855
+- date: 2026-12-10
+  route: Grass Valley Park to Roman Way
+  tracker: https://hohohere.com/bodmin/5c8210c5-9dff-4f48-bf6c-7295c61f2786
+- date: 2026-12-11
+  route: Canyke Fields to Abbots Close
+  tracker: https://hohohere.com/bodmin/f76b9b2e-1359-4596-aedc-491a349917a2
+- date: 2026-12-14
+  route: Bodiniel View to Tanwood View
+  tracker: https://hohohere.com/bodmin/0d7c6748-dd6a-46b1-bfd6-5a65eadc0ede
+- date: 2026-12-15
+  route: Foxglove Road to Foulston Way
+  tracker: https://hohohere.com/bodmin/b391a8b5-55c0-4053-81d9-f7fd47c1114b
+- date: 2026-12-16
+  route: Wingfield to Barons Meadow
+  tracker: https://hohohere.com/bodmin/5bb663fb-128f-445a-b61b-71f2ced72cfa
+- date: 2026-12-17
+  route: Statham Road to Bosvenna View
+  tracker: https://hohohere.com/bodmin/337ffb09-79d8-4f9b-b67b-e7ba5cecf685
+- date: 2026-12-18
+  route: Tanners Road to Watchmakers
+  tracker: https://hohohere.com/bodmin/8ce42021-4b44-467a-b129-1f113a6a20aa

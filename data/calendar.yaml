@@ -1,12 +1,9 @@
 # One line per date. Past dates disappear automatically on the next build.
+# The sleigh's evening runs are added from data/sleigh.yaml — don't list them here.
 - date: 2026-11-27
   title: Father Christmas at the Bodmin Christmas lights switch-on
   page: /events/father-christmas-sleigh/
   note: Fore Street, outside Boots
-- date: 2026-11-30
-  title: Father Christmas sleigh collections begin
-  page: /events/father-christmas-sleigh/
-  note: Monday to Friday evenings through December — routes to follow
 - date: 2027-03-05
   title: St Piran's Day parade
   page: /events/st-pirans-day/

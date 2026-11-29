@@ -18,10 +18,16 @@ Every December we take our sleigh around the streets of Bodmin collecting for Li
 ## 2026 dates
 
 - **Friday 27 November** — Fore Street, outside Boots, for the Christmas lights switch-on.
-- **From Monday 30 November** — evening rounds, Monday to Friday, about 5:30pm to 8pm.
+- **Monday 30 November to Friday 18 December** — evening rounds, Monday to Friday, 6pm to 8pm. The routes are below.
 - **Saturdays** — ASDA Bodmin (dates to be confirmed).
 
-Route maps for each evening will be published here. On Thursdays and Fridays live updates are on our [Facebook page](https://www.facebook.com/profile.php?id=100088359887875). On Christmas Eve you can follow Father Christmas worldwide on the [NORAD Santa Tracker](https://www.noradsanta.org/).
+## Evening routes and live tracker
+
+Each evening you can follow the sleigh live on a map, so you know when Father Christmas is getting close to your street. The sleigh's position comes from a volunteer's phone, so it may be a few minutes behind. Please take care near roads.
+
+{{< sleigh-routes >}}
+
+You can also see [all the routes on one page](https://hohohere.com/bodmin) and add them to your phone's calendar. On Christmas Eve you can follow Father Christmas worldwide on the [NORAD Santa Tracker](https://www.noradsanta.org/).
 
 ## We need new elves!
 
