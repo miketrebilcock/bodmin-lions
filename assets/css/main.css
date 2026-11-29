@@ -167,3 +167,8 @@ th,td{border:1px solid var(--line);padding:.4rem .6rem;text-align:left}
 .facts-title{margin:0;font-size:1.25rem}
 .facts>p{margin:0}
 .sleigh-runs .streets{display:block;color:var(--muted);font-size:.95rem}
+.sleigh-box{margin-top:2rem}
+.sleigh-box .facts{position:relative}
+.sleigh-art{position:absolute;top:.75rem;right:1rem;width:9rem;height:auto}
+.sleigh-box .facts-title,.sleigh-box .facts-title+p{padding-right:10rem}
+@media (max-width:40rem){.sleigh-art{width:5rem;top:.6rem;right:.75rem}.sleigh-box .facts-title{padding-right:5.5rem}.sleigh-box .facts-title+p{padding-right:0}}

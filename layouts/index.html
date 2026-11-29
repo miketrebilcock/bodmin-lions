@@ -20,8 +20,9 @@
 {{- with site.GetPage "/events/father-christmas-sleigh" }}{{ with .Params.event }}
 {{- $from := (time.AsTime .start).AddDate 0 0 -42 }}{{ $to := (time.AsTime (.end | default .start)).AddDate 0 0 1 }}
 {{- if and (now.After $from) (now.Before $to) }}
-<section class="wrap" aria-labelledby="sleigh">
+<section class="wrap sleigh-box" aria-labelledby="sleigh">
   <div class="facts">
+    {{- with resources.Get "images/sleigh.svg" }}<img class="sleigh-art" src="{{ .RelPermalink }}" width="200" height="120" alt="">{{ end }}
     <h2 id="sleigh" class="facts-title">Father Christmas is coming to your street</h2>
     <p>Our sleigh is out in Bodmin {{ with sort hugo.Data.sleigh.runs "date" }}every weekday evening from {{ (time.AsTime (index . 0).date).Format "2 January" }} to {{ (time.AsTime (index . (sub (len .) 1)).date).Format "2 January" }}, {{ hugo.Data.sleigh.times }}{{ end }}, collecting for local charities. Follow it live on the map to see when it's near you.</p>
     {{ partial "sleigh-runs.html" (dict "limit" 5) }}
