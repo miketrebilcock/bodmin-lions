@@ -3,13 +3,18 @@
   {{ if not .Params.hero }}<h1>{{ .Title }}</h1>{{ end }}
   {{ .Content }}
   {{ $today := now.Format "2006-01-02" }}
-  {{ $items := sort (where hugo.Data.calendar "date" "ge" $today) "date" }}
+  {{ $items := slice }}
+  {{ range hugo.Data.calendar }}{{ $items = $items | append . }}{{ end }}
+  {{ range hugo.Data.sleigh.runs }}
+    {{ $items = $items | append (dict "date" .date "title" "Father Christmas sleigh" "page" "/events/father-christmas-sleigh/" "note" (printf "%s, %s" .route hugo.Data.sleigh.times) "tracker" .tracker) }}
+  {{ end }}
+  {{ $items = sort (where $items "date" "ge" $today) "date" }}
   {{ if $items }}
   <ol class="calendar">
     {{ range $items }}
     <li>
       <time datetime="{{ .date }}">{{ (time.AsTime .date).Format "Monday 2 January 2006" }}</time>
-      <span>{{ if .page }}<a href="{{ strings.TrimPrefix "/" .page | relURL }}">{{ .title }}</a>{{ else }}{{ .title }}{{ end }}{{ with .note }} <small>— {{ . }}</small>{{ end }}</span>
+      <span>{{ if .page }}<a href="{{ strings.TrimPrefix "/" .page | relURL }}">{{ .title }}</a>{{ else }}{{ .title }}{{ end }}{{ with .note }} <small>— {{ . }}</small>{{ end }}{{ with .tracker }} <small>· <a href="{{ . }}" rel="noopener">Follow live</a></small>{{ end }}</span>
     </li>
     {{ end }}
   </ol>

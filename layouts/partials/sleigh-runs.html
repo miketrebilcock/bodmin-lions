@@ -1,0 +1,16 @@
+{{- /* List of upcoming sleigh runs from data/sleigh.yaml. Pass a dict with "limit" (0 = show all). */}}
+{{- $today := now.Format "2006-01-02" }}
+{{- $runs := sort (where hugo.Data.sleigh.runs "date" "ge" $today) "date" }}
+{{- with .limit }}{{ $runs = first . $runs }}{{ end }}
+{{- if $runs }}
+<ol class="calendar sleigh-runs">
+  {{- range $runs }}
+  <li>
+    <time datetime="{{ .date }}">{{ (time.AsTime .date).Format "Monday 2 January" }}</time>
+    <span>{{ .route }} <a href="{{ .tracker }}" rel="noopener">Follow the sleigh live<span class="visually-hidden"> on {{ (time.AsTime .date).Format "Monday 2 January" }}</span></a>{{ with .streets }}<small class="streets">{{ . }}</small>{{ end }}</span>
+  </li>
+  {{- end }}
+</ol>
+{{- else }}
+<p>The sleigh has finished its rounds for this year. Thank you, Bodmin!</p>
+{{- end }}

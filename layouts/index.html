@@ -1,5 +1,13 @@
 {{ define "main" }}
-<section class="hero">
+{{- /* Christmas lights over the hero: shown from the sleigh's first date (the town lights switch-on) until its last date, from the sleigh page's front matter. */}}
+{{- $xmas := false }}
+{{- with site.GetPage "/events/father-christmas-sleigh" }}{{ with .Params.event }}
+{{- $from := time.AsTime .start }}
+{{- $to := (time.AsTime (.end | default .start)).AddDate 0 0 1 }}
+{{- $xmas = and (now.After $from) (now.Before $to) }}
+{{- end }}{{ end }}
+<section class="hero{{ if $xmas }} xmas{{ end }}">
+  {{- if $xmas }}<div class="xmas-lights" aria-hidden="true"></div>{{ end }}
   {{- with resources.Get "images/hero-fore-street.jpg" }}
   {{- $l := .Resize "960x webp q72" }}{{ $s := .Resize "640x webp q68" }}
   <img class="hero-bg" src="{{ $l.RelPermalink }}" srcset="{{ $s.RelPermalink }} 640w, {{ $l.RelPermalink }} 960w" sizes="100vw" width="{{ $l.Width }}" height="{{ $l.Height }}" alt="" fetchpriority="high">
@@ -16,12 +24,19 @@
   </div>
 </section>
 
-{{- /* Elves appeal: shown from 6 weeks before the sleigh starts until its last date (front matter of the sleigh page). */}}
+{{- /* Sleigh routes and elves appeal: shown from 6 weeks before the sleigh starts until its last date (front matter of the sleigh page). */}}
 {{- with site.GetPage "/events/father-christmas-sleigh" }}{{ with .Params.event }}
 {{- $from := (time.AsTime .start).AddDate 0 0 -42 }}{{ $to := (time.AsTime (.end | default .start)).AddDate 0 0 1 }}
 {{- if and (now.After $from) (now.Before $to) }}
-<section class="wrap" aria-labelledby="elves">
-  <p class="notice"><strong id="elves">Father Christmas is coming back to Bodmin — and we need new elves!</strong> Could you spare a few hours over a couple of evenings in December? <a href="{{ "join/" | relURL }}">Find out how to help</a></p>
+<section class="wrap sleigh-box" aria-labelledby="sleigh">
+  <div class="facts">
+    {{- with resources.Get "images/sleigh.svg" }}<img class="sleigh-art" src="{{ .RelPermalink }}" width="200" height="120" alt="">{{ end }}
+    <h2 id="sleigh" class="facts-title">Father Christmas is coming to your street</h2>
+    <p>Our sleigh is out in Bodmin {{ with sort hugo.Data.sleigh.runs "date" }}every weekday evening from {{ (time.AsTime (index . 0).date).Format "2 January" }} to {{ (time.AsTime (index . (sub (len .) 1)).date).Format "2 January" }}, {{ hugo.Data.sleigh.times }}{{ end }}, collecting for local charities. Follow it live on the map to see when it's near you.</p>
+    {{ partial "sleigh-runs.html" (dict "limit" 5) }}
+    <p><a href="{{ "events/father-christmas-sleigh/" | relURL }}#evening-routes-and-live-tracker">All the routes and dates</a></p>
+    <p><strong>We need new elves!</strong> Could you spare a few hours over a couple of evenings in December? <a href="{{ "join/" | relURL }}">Find out how to help</a></p>
+  </div>
 </section>
 {{- end }}{{ end }}{{ end }}
 
