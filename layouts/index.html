@@ -12,7 +12,7 @@
 {{- end }}{{ end }}
 {{- /* Over Christmas (same dates as the lights) the hero shows the sleigh photo on the right half instead of the summer bunting. */}}
 {{- $photo := cond $xmas "images/heroes/father-christmas-sleigh-fore-street.jpg" "images/hero-fore-street.jpg" }}
-{{- $credit := cond $xmas "Father Christmas on the Lions sleigh in Fore Street, Bodmin" "Fore Street, Bodmin, under the Lions' summer bunting" }}
+{{- $credit := cond $xmas "Father Christmas on the Lions sleigh in Fore Street, Bodmin. Photo: Bodmin Camera Club" "Fore Street, Bodmin, under the Lions' summer bunting" }}
 <section class="hero{{ if $xmas }} xmas photo-right{{ end }}">
   {{- if $xmas }}<div class="xmas-lights" aria-hidden="true"></div>{{ end }}
   {{- with resources.Get $photo }}

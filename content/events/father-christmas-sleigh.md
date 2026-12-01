@@ -12,6 +12,7 @@ event:
 hero: images/heroes/father-christmas-sleigh-fore-street.jpg
 heroAlt: "Father Christmas waving from the Bodmin Lions sleigh, lit up with coloured lights, in Fore Street, Bodmin"
 heroY: 60
+heroCredit: "Photo: Bodmin Camera Club"
 ---
 Every December we take our sleigh around the streets of Bodmin collecting for Lions and other charities. In December 2025 the people of Bodmin gave **£5,183** — thank you.
 
