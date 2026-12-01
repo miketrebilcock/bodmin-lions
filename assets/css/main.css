@@ -179,4 +179,10 @@ th,td{border:1px solid var(--line);padding:.4rem .6rem;text-align:left}
 .xmas-lights::after{content:"";background-image:url(../images/xmas/glow-b.svg);animation:twinkle 2.4s ease-in-out 1.2s infinite alternate}
 @keyframes twinkle{from{opacity:.15}to{opacity:1}}
 .hero.xmas{padding-top:5rem}
+/* Christmas home hero: portrait sleigh photo on the right half, text on plain blue (phones keep the full-width photo under the blue overlay). */
+@media (min-width:52rem){
+  .hero.photo-right::before{display:none}
+  .hero.photo-right .hero-bg{left:auto;right:0;width:50%;object-position:center 52%;-webkit-mask-image:linear-gradient(90deg,transparent 0,#000 18%);mask-image:linear-gradient(90deg,transparent 0,#000 18%)}
+  .hero.photo-right .wrap > *{max-width:min(34rem,46vw)}
+}
 @media (prefers-reduced-motion:reduce){.xmas-lights::before,.xmas-lights::after{animation:none;opacity:.7}}
