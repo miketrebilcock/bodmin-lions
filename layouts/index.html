@@ -10,11 +10,14 @@
 {{- $xmas = and (now.After $start) (now.Before $to) }}
 {{- $sleighBox = and (now.After ($start.AddDate 0 0 -42)) (now.Before $to) }}
 {{- end }}{{ end }}
-<section class="hero{{ if $xmas }} xmas{{ end }}">
+{{- /* Over Christmas (same dates as the lights) the hero shows the sleigh photo on the right half instead of the summer bunting. */}}
+{{- $photo := cond $xmas "images/heroes/father-christmas-sleigh-fore-street.jpg" "images/hero-fore-street.jpg" }}
+{{- $credit := cond $xmas "Father Christmas on the Lions sleigh in Fore Street, Bodmin" "Fore Street, Bodmin, under the Lions' summer bunting" }}
+<section class="hero{{ if $xmas }} xmas photo-right{{ end }}">
   {{- if $xmas }}<div class="xmas-lights" aria-hidden="true"></div>{{ end }}
-  {{- with resources.Get "images/hero-fore-street.jpg" }}
+  {{- with resources.Get $photo }}
   {{- $l := .Resize "960x webp q72" }}{{ $s := .Resize "640x webp q68" }}
-  <img class="hero-bg" src="{{ $l.RelPermalink }}" srcset="{{ $s.RelPermalink }} 640w, {{ $l.RelPermalink }} 960w" sizes="100vw" width="{{ $l.Width }}" height="{{ $l.Height }}" alt="" fetchpriority="high">
+  <img class="hero-bg" src="{{ $l.RelPermalink }}" srcset="{{ $s.RelPermalink }} 640w, {{ $l.RelPermalink }} 960w" sizes="{{ if $xmas }}(min-width: 52rem) 50vw, {{ end }}100vw" width="{{ $l.Width }}" height="{{ $l.Height }}" alt="" fetchpriority="high">
   {{- end }}
   <div class="wrap">
     <h1>Ordinary local people doing extraordinary things for Bodmin</h1>
@@ -24,7 +27,7 @@
       <a class="btn" href="{{ "funding/" | relURL }}">Ask us for help</a>
       <a class="btn" href="{{ "calendar/" | relURL }}">What's on</a>
     </p>
-    <p class="hero-credit">Fore Street, Bodmin, under the Lions' summer bunting</p>
+    <p class="hero-credit">{{ $credit }}</p>
   </div>
 </section>
 

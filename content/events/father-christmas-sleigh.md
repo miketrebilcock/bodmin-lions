@@ -9,8 +9,8 @@ event:
   when: Friday 27 November to Saturday 19 December 2026
   venue: Streets of Bodmin and ASDA Bodmin
   action: "Volunteers needed — [email us](mailto:bodmin.lions@outlook.com?subject=Sleigh%20volunteer)."
-hero: images/heroes/father-christmas-sleigh-night.jpg
-heroAlt: "Father Christmas on the Bodmin Lions sleigh, lit up with coloured lights at night"
+hero: images/heroes/father-christmas-sleigh-fore-street.jpg
+heroAlt: "Father Christmas waving from the Bodmin Lions sleigh, lit up with coloured lights, in Fore Street, Bodmin"
 heroY: 60
 ---
 Every December we take our sleigh around the streets of Bodmin collecting for Lions and other charities. In December 2025 the people of Bodmin gave **£5,183** — thank you.
